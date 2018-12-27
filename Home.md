@@ -1,3 +1,7 @@
 Welcome to the moviethumbs wiki!
 
 A Bash wrapper combining  ffmpegthumbnailer and Imagemagick montage.
+
+Usage on XUbuntu 18.04 from Thunar File Manager 1.6.15 as a Custom action
+
+[[images/Thunar.custom.actions.usage_c9.png]]
